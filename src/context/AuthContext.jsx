@@ -1,6 +1,6 @@
-import { createContext , useState} from "react";
+import { createContext , useState ,useContext} from "react";
 
-export const AuthContext = createContext(null);
+const AuthContext = createContext(null);
 
 export default function AuthProvider({ children }){
     const [user, setUser] = useState(
@@ -48,4 +48,10 @@ export default function AuthProvider({ children }){
 
     return <AuthContext.Provider value={{signUp, user, logout, login}} >{children}</AuthContext.Provider>
 
+}
+
+export function useAuth(){
+    const context = useContext(AuthContext)
+    
+    return context;
 }
