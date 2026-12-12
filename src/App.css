@@ -413,6 +413,28 @@ body {
   color: #007bff;
 }
 
+.checkout-empty {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  color: #666;
+}
+
+.whatsapp-help {
+  color: #666;
+  font-size: 0.875rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #fff;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1da851;
+}
+
 .order-success {
   text-align: center;
   padding: 4rem 2rem;
